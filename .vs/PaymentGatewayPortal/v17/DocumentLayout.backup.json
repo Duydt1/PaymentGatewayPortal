@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\controllers\\bankscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:controllers\\bankscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\datas\\paymentgatewaydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:datas\\paymentgatewaydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\repositories\\receipttemplaterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:repositories\\receipttemplaterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\paymentgatewayportal.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:paymentgatewayportal.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\datas\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:datas\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:services\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:services\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\services\\orderdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:services\\orderdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\services\\paymentaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:services\\paymentaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|e:\\sourcecode\\paymentgateway\\paymentgatewayportal\\datas\\entities\\receipttemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCB9F462-95CB-4FF2-A7B1-C85276BCA7D4}|PaymentGatewayPortal.csproj|solutionrelative:datas\\entities\\receipttemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 379,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BanksController.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Controllers\\BanksController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BanksController.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Controllers\\BanksController.cs",
+              "RelativeToolTip": "Controllers\\BanksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T07:32:39.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-15T08:33:04.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PaymentGatewayDbContext.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Datas\\PaymentGatewayDbContext.cs",
+              "RelativeDocumentMoniker": "Datas\\PaymentGatewayDbContext.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Datas\\PaymentGatewayDbContext.cs",
+              "RelativeToolTip": "Datas\\PaymentGatewayDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T07:47:47.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PaymentGatewayPortal.http",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\PaymentGatewayPortal.http",
+              "RelativeDocumentMoniker": "PaymentGatewayPortal.http",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\PaymentGatewayPortal.http",
+              "RelativeToolTip": "PaymentGatewayPortal.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-11T07:14:35.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "Services\\PdfService.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\PdfService.cs",
+              "RelativeToolTip": "Services\\PdfService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T03:37:18.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Datas\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Datas\\Entities\\Order.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Datas\\Entities\\Order.cs",
+              "RelativeToolTip": "Datas\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T03:34:09.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\OrderRepository.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T10:30:15.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\BaseService.cs",
+              "RelativeDocumentMoniker": "Services\\BaseService.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\BaseService.cs",
+              "RelativeToolTip": "Services\\BaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T10:20:09.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymentAccountService.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\PaymentAccountService.cs",
+              "RelativeDocumentMoniker": "Services\\PaymentAccountService.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\PaymentAccountService.cs",
+              "RelativeToolTip": "Services\\PaymentAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T10:20:06.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderDetailService.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\OrderDetailService.cs",
+              "RelativeDocumentMoniker": "Services\\OrderDetailService.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\OrderDetailService.cs",
+              "RelativeToolTip": "Services\\OrderDetailService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T10:20:04.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Services\\OrderService.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\OrderService.cs",
+              "RelativeToolTip": "Services\\OrderService.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAA7wHcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T02:10:43.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrdersController.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Controllers\\OrdersController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAIwGIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T08:28:34.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReceiptTemplateRepository.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Repositories\\ReceiptTemplateRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ReceiptTemplateRepository.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Repositories\\ReceiptTemplateRepository.cs",
+              "RelativeToolTip": "Repositories\\ReceiptTemplateRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T06:43:23.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReceiptTemplate.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Datas\\Entities\\ReceiptTemplate.cs",
+              "RelativeDocumentMoniker": "Datas\\Entities\\ReceiptTemplate.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Datas\\Entities\\ReceiptTemplate.cs",
+              "RelativeToolTip": "Datas\\Entities\\ReceiptTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T02:10:19.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\RoleService.cs",
+              "RelativeDocumentMoniker": "Services\\RoleService.cs",
+              "ToolTip": "E:\\SourceCode\\PaymentGateway\\PaymentGatewayPortal\\Services\\RoleService.cs",
+              "RelativeToolTip": "Services\\RoleService.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAkwBcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T03:37:51.76Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

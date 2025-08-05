@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8IKUZf2A3k4blprn1Ux5QjR5av54zUk3qKiPo0LtI68=",
+  "Source": "PaymentGatewayPortal",
+  "BasePath": "_content/PaymentGatewayPortal",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,211 @@
+[08:37:49 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[08:37:50 INF] Now listening on: https://localhost:7116
+[08:37:50 INF] Now listening on: http://localhost:5146
+[08:37:50 INF] Application started. Press Ctrl+C to shut down.
+[08:37:50 INF] Hosting environment: Development
+[08:37:50 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[08:37:50 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[08:37:50 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 248.4245ms
+[08:37:50 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[08:37:50 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[08:37:50 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 15.9052ms
+[08:37:50 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.2614ms
+[08:37:51 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[08:37:51 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 242.4971ms
+[08:39:44 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Settings - application/json 154
+[08:39:45 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.SettingsController.PostSetting (PaymentGatewayPortal)'
+[08:39:45 INF] Route matched with {action = "PostSetting", controller = "Settings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Setting]]] PostSetting(PaymentGatewayPortal.Models.Requests.SettingRequest) on controller PaymentGatewayPortal.Controllers.SettingsController (PaymentGatewayPortal).
+[08:39:53 INF] Executed DbCommand (52ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = Guid), @p7='?' (DbType = DateTime), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET AUTOCOMMIT = 1;
+INSERT INTO `Setting` (`Id`, `CreatedDate`, `Description`, `Group`, `IsActive`, `Key`, `OwnerId`, `UpdatedDate`, `Value`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+[08:39:53 INF] Created new Setting with ID: "612b158e-5edf-4455-97a9-5705db157d77"
+[08:40:11 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[PaymentGatewayPortal.Datas.Entities.Setting, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[08:40:11 INF] Executed action PaymentGatewayPortal.Controllers.SettingsController.PostSetting (PaymentGatewayPortal) in 26279.3214ms
+[08:40:11 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.SettingsController.PostSetting (PaymentGatewayPortal)'
+[08:40:11 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/Settings - 200 null application/json; charset=utf-8 26519.806ms
+[08:42:36 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[08:42:37 INF] Now listening on: https://localhost:7116
+[08:42:37 INF] Now listening on: http://localhost:5146
+[08:42:37 INF] Application started. Press Ctrl+C to shut down.
+[08:42:37 INF] Hosting environment: Development
+[08:42:37 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[08:42:37 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[08:42:38 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 244.2366ms
+[08:42:38 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[08:42:38 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[08:42:38 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 12.9183ms
+[08:42:38 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.1588ms
+[08:42:38 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[08:42:38 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 222.0628ms
+[08:42:51 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Settings - application/json 154
+[08:42:51 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.SettingsController.PostSetting (PaymentGatewayPortal)'
+[08:42:51 INF] Route matched with {action = "PostSetting", controller = "Settings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Setting]]] PostSetting(PaymentGatewayPortal.Models.Requests.SettingRequest) on controller PaymentGatewayPortal.Controllers.SettingsController (PaymentGatewayPortal).
+[08:42:56 INF] Executed DbCommand (56ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = Guid), @p7='?' (DbType = DateTime), @p8='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET AUTOCOMMIT = 1;
+INSERT INTO `Setting` (`Id`, `CreatedDate`, `Description`, `Group`, `IsActive`, `Key`, `OwnerId`, `UpdatedDate`, `Value`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+[08:42:56 INF] Created new Setting with ID: "818ddf1b-732c-4af3-9abe-69f44f66afd2"
+[08:42:56 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[PaymentGatewayPortal.Datas.Entities.Setting, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[08:42:56 INF] Executed action PaymentGatewayPortal.Controllers.SettingsController.PostSetting (PaymentGatewayPortal) in 5418.076ms
+[08:42:56 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.SettingsController.PostSetting (PaymentGatewayPortal)'
+[08:42:56 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/Settings - 200 null application/json; charset=utf-8 5669.3793ms
+[10:52:13 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[10:52:13 INF] Now listening on: https://localhost:7116
+[10:52:13 INF] Now listening on: http://localhost:5146
+[10:52:13 INF] Application started. Press Ctrl+C to shut down.
+[10:52:13 INF] Hosting environment: Development
+[10:52:13 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[10:52:14 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[10:52:14 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 245.5622ms
+[10:52:14 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[10:52:14 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[10:52:14 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 17.6481ms
+[10:52:14 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 46.0582ms
+[10:52:14 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[10:52:14 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 213.7204ms
+[11:33:47 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Orders - application/json 399
+[11:33:47 INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '2/25/2025 3:13:24 AM', Current time (UTC): '6/5/2025 4:33:47 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+[11:33:47 INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '2/25/2025 3:13:24 AM', Current time (UTC): '6/5/2025 4:33:47 AM'.
+[11:33:47 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[11:33:47 INF] Route matched with {action = "PostOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] PostOrder(PaymentGatewayPortal.Models.Requests.OrderRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[11:33:48 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[11:33:48 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal) in 1190.7988ms
+[11:33:48 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[11:33:48 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/Orders - 200 null application/json; charset=utf-8 1424.2208ms
+[13:18:39 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Orders - application/json 399
+[13:18:39 INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '2/25/2025 3:13:24 AM', Current time (UTC): '6/5/2025 6:18:39 AM'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+[13:18:39 INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '2/25/2025 3:13:24 AM', Current time (UTC): '6/5/2025 6:18:39 AM'.
+[13:18:39 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:18:39 INF] Route matched with {action = "PostOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] PostOrder(PaymentGatewayPortal.Models.Requests.OrderRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[13:19:01 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[13:19:01 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal) in 21459.2865ms
+[13:19:01 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:19:01 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/Orders - 200 null application/json; charset=utf-8 21503.1959ms
+[13:19:51 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/auth/login - application/json 68
+[13:19:51 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[13:19:51 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.String]]] LoginAsync(PaymentGatewayPortal.Models.Requests.LoginRequest) on controller PaymentGatewayPortal.Controllers.AuthController (PaymentGatewayPortal).
+[13:19:52 INF] Executed DbCommand (54ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`Address`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`FullName`, `a`.`Identity`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`MerchantId`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedEmail` = @__normalizedEmail_0
+LIMIT 2
+[13:19:52 INF] Executed DbCommand (10ms) [Parameters=[@__userId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @__userId_0
+[13:19:52 INF] User logged in successfully: duydt6@trananh.org
+[13:19:52 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[13:19:52 INF] Executed action PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal) in 971.3349ms
+[13:19:52 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[13:19:52 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/auth/login - 200 null application/json; charset=utf-8 1020.4801ms
+[13:20:10 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Orders - application/json 399
+[13:20:10 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:20:10 INF] Route matched with {action = "PostOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] PostOrder(PaymentGatewayPortal.Models.Requests.OrderRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[13:20:32 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[13:20:32 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal) in 21645.5087ms
+[13:20:32 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:20:32 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/Orders - 200 null application/json; charset=utf-8 21702.1247ms
+[13:23:57 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Orders - application/json 399
+[13:23:57 INF] Failed to validate the token.
+System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.FormatException: IDX10400: Unable to decode: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64url encoded string.
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoder.Decode(ReadOnlySpan`1 strSpan, Span`1 output)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(ReadOnlySpan`1 strSpan, Int32 startIndex, Int32 length, Boolean createHeaderClaimSet)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+[13:23:57 INF] Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+[13:23:57 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:23:57 INF] Route matched with {action = "PostOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] PostOrder(PaymentGatewayPortal.Models.Requests.OrderRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[13:24:18 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[13:24:18 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal) in 17316.769ms
+[13:24:18 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:24:18 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/Orders - 200 null application/json; charset=utf-8 17358.1278ms
+[13:37:22 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[13:37:23 INF] Now listening on: https://localhost:7116
+[13:37:23 INF] Now listening on: http://localhost:5146
+[13:37:23 INF] Application started. Press Ctrl+C to shut down.
+[13:37:23 INF] Hosting environment: Development
+[13:37:23 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[13:37:23 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[13:37:23 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 240.1546ms
+[13:37:23 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[13:37:23 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[13:37:23 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 11.3947ms
+[13:37:23 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 53.2675ms
+[13:37:23 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[13:37:24 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 207.3461ms
+[13:38:30 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/auth/login - application/json 68
+[13:38:30 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[13:38:30 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.String]]] LoginAsync(PaymentGatewayPortal.Models.Requests.LoginRequest) on controller PaymentGatewayPortal.Controllers.AuthController (PaymentGatewayPortal).
+[13:38:32 INF] Executed DbCommand (54ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`Address`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`FullName`, `a`.`Identity`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`MerchantId`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedEmail` = @__normalizedEmail_0
+LIMIT 2
+[13:38:32 INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @__userId_0
+[13:38:32 INF] User logged in successfully: duydt6@trananh.org
+[13:38:32 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[13:38:32 INF] Executed action PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal) in 1987.6721ms
+[13:38:32 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[13:38:32 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/auth/login - 200 null application/json; charset=utf-8 2153.7013ms
+[13:38:56 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Orders - application/json 399
+[13:38:56 INF] Failed to validate the token.
+System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.FormatException: IDX10400: Unable to decode: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64url encoded string.
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoder.Decode(ReadOnlySpan`1 strSpan, Span`1 output)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(ReadOnlySpan`1 strSpan, Int32 startIndex, Int32 length, Boolean createHeaderClaimSet)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+[13:38:56 INF] Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+[13:38:56 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:38:56 INF] Route matched with {action = "PostOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] PostOrder(PaymentGatewayPortal.Models.Requests.OrderRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[13:52:07 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[13:52:08 INF] Now listening on: https://localhost:7116
+[13:52:08 INF] Now listening on: http://localhost:5146
+[13:52:08 INF] Application started. Press Ctrl+C to shut down.
+[13:52:08 INF] Hosting environment: Development
+[13:52:08 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[13:52:08 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[13:52:08 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 237.6436ms
+[13:52:08 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[13:52:08 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[13:52:08 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 13.235ms
+[13:52:08 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.27ms
+[13:52:08 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[13:52:08 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 207.8992ms
+[13:54:17 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Orders - application/json 399
+[13:54:17 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:54:17 INF] Route matched with {action = "PostOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] PostOrder(PaymentGatewayPortal.Models.Requests.OrderRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[13:54:40 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[13:54:40 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal) in 22495.1085ms
+[13:54:40 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:54:40 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/Orders - 200 null application/json; charset=utf-8 22736.0484ms
+[13:54:44 INF] Request starting HTTP/1.1 POST https://localhost:7116/api/Orders - application/json 399
+[13:54:44 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:54:44 INF] Route matched with {action = "PostOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] PostOrder(PaymentGatewayPortal.Models.Requests.OrderRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[13:55:09 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+[13:55:09 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal) in 24285.8797ms
+[13:55:09 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.PostOrder (PaymentGatewayPortal)'
+[13:55:09 INF] Request finished HTTP/1.1 POST https://localhost:7116/api/Orders - 200 null application/json; charset=utf-8 24325.853ms

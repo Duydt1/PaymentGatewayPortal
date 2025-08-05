@@ -1,0 +1,14 @@
+[09:56:31 INF] Executed DbCommand (39ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[09:56:31 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[09:56:31 INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+[09:56:31 INF] Applying migration '20250703025616_AddNoteForOrder'.
+[09:56:31 INF] Executed DbCommand (72ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `Order` ADD `Note` varchar(300) CHARACTER SET utf8mb4 NULL;
+[09:56:31 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20250703025616_AddNoteForOrder', '8.0.11');

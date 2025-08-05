@@ -1,0 +1,6 @@
+@PaymentGateway_HostAddress = http://localhost:5146
+
+GET {{PaymentGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

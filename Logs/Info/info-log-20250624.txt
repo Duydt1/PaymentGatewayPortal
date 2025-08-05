@@ -1,0 +1,98 @@
+[17:28:14 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[17:28:15 INF] Now listening on: https://localhost:7116
+[17:28:15 INF] Now listening on: http://localhost:5146
+[17:28:15 INF] Application started. Press Ctrl+C to shut down.
+[17:28:15 INF] Hosting environment: Development
+[17:28:15 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[17:28:23 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/Auth/Login - null null
+[17:28:24 INF] CORS policy execution successful.
+[17:28:24 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/Auth/Login - 204 null null 1349.6129ms
+[17:28:24 INF] Request starting HTTP/2 POST https://localhost:7116/api/Auth/Login - application/json 56
+[17:28:24 INF] CORS policy execution successful.
+[17:28:24 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[17:28:24 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.String]]] LoginAsync(PaymentGatewayPortal.Models.Requests.LoginRequest) on controller PaymentGatewayPortal.Controllers.AuthController (PaymentGatewayPortal).
+[17:28:25 INF] Request starting HTTP/2 POST https://localhost:7116/api/Auth/Login - application/json 56
+[17:28:25 INF] CORS policy execution successful.
+[17:28:25 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[17:28:25 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.String]]] LoginAsync(PaymentGatewayPortal.Models.Requests.LoginRequest) on controller PaymentGatewayPortal.Controllers.AuthController (PaymentGatewayPortal).
+[17:28:25 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[17:28:25 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 216.6082ms
+[17:28:25 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[17:28:25 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[17:28:25 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 10.4604ms
+[17:28:25 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 84.8648ms
+[17:28:25 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[17:28:25 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 184.6603ms
+[17:28:26 INF] Executed DbCommand (56ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`Address`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`FullName`, `a`.`Identity`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`MerchantId`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedEmail` = @__normalizedEmail_0
+LIMIT 2
+[17:28:26 INF] Executed DbCommand (58ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`Address`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`FullName`, `a`.`Identity`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`MerchantId`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedEmail` = @__normalizedEmail_0
+LIMIT 2
+[17:28:27 INF] Executed DbCommand (15ms) [Parameters=[@__userId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @__userId_0
+[17:28:27 INF] Executed DbCommand (13ms) [Parameters=[@__userId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @__userId_0
+[17:28:27 INF] User logged in successfully: duydt6@trananh.org
+[17:28:27 INF] User logged in successfully: duydt6@trananh.org
+[17:28:27 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[17:28:27 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[17:28:27 INF] Executed action PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal) in 2195.8815ms
+[17:28:27 INF] Executed action PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal) in 2751.5278ms
+[17:28:27 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[17:28:27 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[17:28:27 INF] Request finished HTTP/2 POST https://localhost:7116/api/Auth/Login - 200 null application/json; charset=utf-8 2255.4723ms
+[17:28:27 INF] Request finished HTTP/2 POST https://localhost:7116/api/Auth/Login - 200 null application/json; charset=utf-8 2851.1274ms
+[17:28:30 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/Settings?searchTerm=&fromDate=1999-01-01&toDate=9999-01-01&status=0&page=1&pageSize=5&ownerId= - null null
+[17:28:30 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/Banks?searchTerm=&fromDate=1999-01-01&toDate=9999-01-01&status=0&page=1&pageSize=1000&ownerId= - null null
+[17:28:30 INF] CORS policy execution successful.
+[17:28:30 INF] CORS policy execution successful.
+[17:28:30 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/Settings?searchTerm=&fromDate=1999-01-01&toDate=9999-01-01&status=0&page=1&pageSize=5&ownerId= - 204 null null 25.5609ms
+[17:28:30 INF] Request starting HTTP/2 GET https://localhost:7116/api/Banks?searchTerm=&fromDate=1999-01-01&toDate=9999-01-01&status=0&page=1&pageSize=1000&ownerId= - null null
+[17:28:30 INF] Request starting HTTP/2 GET https://localhost:7116/api/Settings?searchTerm=&fromDate=1999-01-01&toDate=9999-01-01&status=0&page=1&pageSize=5&ownerId= - null null
+[17:28:30 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/Banks?searchTerm=&fromDate=1999-01-01&toDate=9999-01-01&status=0&page=1&pageSize=1000&ownerId= - 204 null null 26.5597ms
+[17:28:30 INF] CORS policy execution successful.
+[17:28:30 INF] CORS policy execution successful.
+[17:28:30 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.BanksController.GetBank (PaymentGatewayPortal)'
+[17:28:30 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.SettingsController.GetSetting (PaymentGatewayPortal)'
+[17:28:30 INF] Route matched with {action = "GetSetting", controller = "Settings"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Setting]]]] GetSetting(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.SettingsController (PaymentGatewayPortal).
+[17:28:30 INF] Route matched with {action = "GetBank", controller = "Banks"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Bank]]]] GetBank(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.BanksController (PaymentGatewayPortal).
+[17:28:30 INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Bank` AS `b`
+[17:28:30 INF] Executed DbCommand (10ms) [Parameters=[@__filterRequest_OwnerId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Setting` AS `s`
+WHERE `s`.`OwnerId` = @__filterRequest_OwnerId_0
+[17:28:30 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_OwnerId_0='?' (DbType = Guid), @__p_2='?' (DbType = Int32), @__p_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `s`.`Id`, `s`.`CreatedDate`, `s`.`Description`, `s`.`Group`, `s`.`IsActive`, `s`.`Key`, `s`.`OwnerId`, `s`.`UpdatedDate`, `s`.`Value`
+FROM `Setting` AS `s`
+WHERE `s`.`OwnerId` = @__filterRequest_OwnerId_0
+ORDER BY `s`.`CreatedDate` DESC
+LIMIT @__p_2 OFFSET @__p_1
+[17:28:30 INF] Executed DbCommand (9ms) [Parameters=[@__p_1='?' (DbType = Int32), @__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `b`.`Id`, `b`.`Bin`, `b`.`Code`, `b`.`CreatedDate`, `b`.`IsTransfer`, `b`.`Logo`, `b`.`LookupSupported`, `b`.`Name`, `b`.`OwnerId`, `b`.`ShortName`, `b`.`Support`, `b`.`SwiftCode`, `b`.`TransferSupported`, `b`.`UpdatedDate`
+FROM `Bank` AS `b`
+ORDER BY `b`.`CreatedDate` DESC
+LIMIT @__p_1 OFFSET @__p_0
+[17:28:30 INF] Fetched 0 Setting(s) with filter: {"SearchTerm":null,"FromDate":"1999-01-01T00:00:00.0000000","ToDate":"9999-01-01T00:00:00.0000000","Status":0,"Page":1,"PageSize":5,"OwnerId":"2ee03d40-f591-4eca-906c-eedf85694d34","$type":"BaseFilterRequest"}
+[17:28:30 INF] Fetched all Settings for merchantId: 
+[17:28:30 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Setting, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[17:28:30 INF] Executed action PaymentGatewayPortal.Controllers.SettingsController.GetSetting (PaymentGatewayPortal) in 380.8946ms
+[17:28:30 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.SettingsController.GetSetting (PaymentGatewayPortal)'
+[17:28:30 INF] Request finished HTTP/2 GET https://localhost:7116/api/Settings?searchTerm=&fromDate=1999-01-01&toDate=9999-01-01&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 522.672ms
+[17:28:30 INF] Fetched 63 Bank(s) with filter: {"SearchTerm":null,"FromDate":"1999-01-01T00:00:00.0000000","ToDate":"9999-01-01T00:00:00.0000000","Status":0,"Page":1,"PageSize":1000,"OwnerId":null,"$type":"BaseFilterRequest"}
+[17:28:30 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Bank, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[17:28:31 INF] Executed action PaymentGatewayPortal.Controllers.BanksController.GetBank (PaymentGatewayPortal) in 551.5316ms
+[17:28:31 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.BanksController.GetBank (PaymentGatewayPortal)'
+[17:28:31 INF] Request finished HTTP/2 GET https://localhost:7116/api/Banks?searchTerm=&fromDate=1999-01-01&toDate=9999-01-01&status=0&page=1&pageSize=1000&ownerId= - 200 null application/json; charset=utf-8 689.1529ms

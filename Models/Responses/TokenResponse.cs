@@ -1,0 +1,12 @@
+﻿namespace PaymentGatewayPortal.Models.Responses
+{
+    public class TokenResponse
+    {
+        public string Access_Token { get; set; }
+        public int Expires_In { get; set; }
+        public DateTime? ExpiresDate { get; set; }
+        public string Token_Type { get; set; }
+        public string Scope { get; set; }
+        public string Issued_At { get; set; }
+    }
+}

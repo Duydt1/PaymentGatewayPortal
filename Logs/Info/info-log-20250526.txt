@@ -1,0 +1,84 @@
+[13:19:35 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[13:19:35 INF] Now listening on: https://localhost:7116
+[13:19:35 INF] Now listening on: http://localhost:5146
+[13:19:35 INF] Application started. Press Ctrl+C to shut down.
+[13:19:35 INF] Hosting environment: Development
+[13:19:35 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[13:19:37 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[13:19:37 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 321.2865ms
+[13:19:37 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[13:19:37 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[13:19:37 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 9.9142ms
+[13:19:37 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 64.3406ms
+[13:19:37 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[13:19:38 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 206.3227ms
+[14:00:54 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[14:00:54 INF] Now listening on: https://localhost:7116
+[14:00:54 INF] Now listening on: http://localhost:5146
+[14:00:54 INF] Application started. Press Ctrl+C to shut down.
+[14:00:54 INF] Hosting environment: Development
+[14:00:54 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[14:00:55 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[14:00:55 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 252.7555ms
+[14:00:55 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[14:00:55 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[14:00:55 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 9.4379ms
+[14:00:55 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.8349ms
+[14:00:56 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[14:00:56 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 228.3036ms
+[14:19:00 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[14:19:01 INF] Now listening on: https://localhost:7116
+[14:19:01 INF] Now listening on: http://localhost:5146
+[14:19:01 INF] Application started. Press Ctrl+C to shut down.
+[14:19:01 INF] Hosting environment: Development
+[14:19:01 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[14:19:01 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[14:19:02 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 256.3517ms
+[14:19:02 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[14:19:02 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[14:19:02 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 15.5924ms
+[14:19:02 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.4526ms
+[14:19:02 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[14:19:02 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 218.9699ms
+[15:48:38 INF] Executed DbCommand (29ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[15:48:38 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[15:48:38 INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+[15:48:38 INF] Applying migration '20250526084830_UpdateSMSLogFields'.
+[15:48:38 INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` DROP COLUMN `Body`;
+[15:48:38 INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` RENAME COLUMN `Phone` TO `Timestamp`;
+[15:48:38 INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` RENAME COLUMN `Otp` TO `SenderPhoneNumber`;
+[15:48:38 INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` RENAME COLUMN `Description` TO `MessageBody`;
+[15:48:38 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20250526084830_UpdateSMSLogFields', '8.0.11');
+[15:55:18 INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[15:55:18 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[15:55:18 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+[15:55:18 INF] Applying migration '20250526085508_UpdateSMSLogFields1'.
+[15:55:18 INF] Executed DbCommand (44ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` MODIFY COLUMN `Type` longtext CHARACTER SET utf8mb4 NULL;
+[15:55:18 INF] Executed DbCommand (52ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` MODIFY COLUMN `Title` longtext CHARACTER SET utf8mb4 NULL;
+[15:55:18 INF] Executed DbCommand (160ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` MODIFY COLUMN `Timestamp` longtext CHARACTER SET utf8mb4 NULL;
+[15:55:18 INF] Executed DbCommand (56ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` MODIFY COLUMN `SenderPhoneNumber` longtext CHARACTER SET utf8mb4 NULL;
+[15:55:18 INF] Executed DbCommand (64ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `SmsLog` MODIFY COLUMN `MessageBody` longtext CHARACTER SET utf8mb4 NULL;
+[15:55:18 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20250526085508_UpdateSMSLogFields1', '8.0.11');

@@ -1,0 +1,12 @@
+[13:47:56 ERR] Error deleting range of OrderDetail: The list of IDs to delete cannot be null or empty.
+System.ArgumentException: The list of IDs to delete cannot be null or empty.
+   at PaymentGatewayPortal.Repositories.BaseRepository`1.DeleteRangeAsync(IEnumerable`1 ids) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Repositories\BaseRepository.cs:line 147
+   at PaymentGatewayPortal.Services.BaseService`2.DeleteRangeAsync(IEnumerable`1 ids) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Services\BaseService.cs:line 213
+[13:59:28 ERR] Error deleting range of OrderDetail: The list of IDs to delete cannot be null or empty.
+System.ArgumentException: The list of IDs to delete cannot be null or empty.
+   at PaymentGatewayPortal.Repositories.BaseRepository`1.DeleteRangeAsync(IEnumerable`1 ids) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Repositories\BaseRepository.cs:line 147
+   at PaymentGatewayPortal.Services.BaseService`2.DeleteRangeAsync(IEnumerable`1 ids) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Services\BaseService.cs:line 213
+[13:59:33 ERR] Error deleting range of OrderDetail: The list of IDs to delete cannot be null or empty.
+System.ArgumentException: The list of IDs to delete cannot be null or empty.
+   at PaymentGatewayPortal.Repositories.BaseRepository`1.DeleteRangeAsync(IEnumerable`1 ids) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Repositories\BaseRepository.cs:line 147
+   at PaymentGatewayPortal.Services.BaseService`2.DeleteRangeAsync(IEnumerable`1 ids) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Services\BaseService.cs:line 213

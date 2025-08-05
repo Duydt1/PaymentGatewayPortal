@@ -1,0 +1,14 @@
+[14:10:27 INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[14:10:27 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[14:10:27 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+[14:10:27 INF] Applying migration '20250619071008_UpdateFieldAmountInTransaction'.
+[14:10:27 INF] Executed DbCommand (29ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `TransactionLog` MODIFY COLUMN `Amount` bigint NULL;
+[14:10:27 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20250619071008_UpdateFieldAmountInTransaction', '8.0.11');

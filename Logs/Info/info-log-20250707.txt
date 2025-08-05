@@ -1,0 +1,806 @@
+[10:53:29 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[10:53:29 INF] Now listening on: https://localhost:7116
+[10:53:29 INF] Now listening on: http://localhost:5146
+[10:53:29 INF] Application started. Press Ctrl+C to shut down.
+[10:53:29 INF] Hosting environment: Development
+[10:53:29 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[10:53:30 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[10:53:30 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 438.9234ms
+[10:53:30 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[10:53:30 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[10:53:30 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 20.7991ms
+[10:53:30 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 70.3262ms
+[10:53:30 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[10:53:30 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 206.0522ms
+[10:56:49 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders - null null
+[10:56:51 INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+[10:56:51 INF] AuthenticationScheme: Bearer was challenged.
+[10:56:51 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders - 401 0 null 1360.079ms
+[10:58:26 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/Auth/Login - null null
+[10:58:26 INF] CORS policy execution successful.
+[10:58:26 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/Auth/Login - 204 null null 20.6021ms
+[10:58:26 INF] Request starting HTTP/2 POST https://localhost:7116/api/Auth/Login - application/json 55
+[10:58:26 INF] CORS policy execution successful.
+[10:58:26 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[10:58:26 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.String]]] LoginAsync(PaymentGatewayPortal.Models.Requests.LoginRequest) on controller PaymentGatewayPortal.Controllers.AuthController (PaymentGatewayPortal).
+[10:58:27 INF] Request starting HTTP/2 POST https://localhost:7116/api/Auth/Login - application/json 55
+[10:58:27 INF] CORS policy execution successful.
+[10:58:27 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[10:58:27 INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.String]]] LoginAsync(PaymentGatewayPortal.Models.Requests.LoginRequest) on controller PaymentGatewayPortal.Controllers.AuthController (PaymentGatewayPortal).
+[10:58:28 INF] Executed DbCommand (57ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`Address`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`FullName`, `a`.`Identity`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`MerchantId`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedEmail` = @__normalizedEmail_0
+LIMIT 2
+[10:58:28 INF] Executed DbCommand (55ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a`.`Id`, `a`.`AccessFailedCount`, `a`.`Address`, `a`.`ConcurrencyStamp`, `a`.`Email`, `a`.`EmailConfirmed`, `a`.`FullName`, `a`.`Identity`, `a`.`LockoutEnabled`, `a`.`LockoutEnd`, `a`.`MerchantId`, `a`.`NormalizedEmail`, `a`.`NormalizedUserName`, `a`.`PasswordHash`, `a`.`PhoneNumber`, `a`.`PhoneNumberConfirmed`, `a`.`SecurityStamp`, `a`.`TwoFactorEnabled`, `a`.`UserName`
+FROM `AspNetUsers` AS `a`
+WHERE `a`.`NormalizedEmail` = @__normalizedEmail_0
+LIMIT 2
+[10:58:28 INF] Executed DbCommand (14ms) [Parameters=[@__userId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @__userId_0
+[10:58:28 INF] Executed DbCommand (12ms) [Parameters=[@__userId_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `a0`.`Name`
+FROM `AspNetUserRoles` AS `a`
+INNER JOIN `AspNetRoles` AS `a0` ON `a`.`RoleId` = `a0`.`Id`
+WHERE `a`.`UserId` = @__userId_0
+[10:58:28 INF] User logged in successfully: haith@trananh.org
+[10:58:28 INF] User logged in successfully: haith@trananh.org
+[10:58:28 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[10:58:28 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[10:58:28 INF] Executed action PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal) in 1052.8372ms
+[10:58:28 INF] Executed action PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal) in 2693.9096ms
+[10:58:28 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[10:58:28 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.AuthController.LoginAsync (PaymentGatewayPortal)'
+[10:58:28 INF] Request finished HTTP/2 POST https://localhost:7116/api/Auth/Login - 200 null application/json; charset=utf-8 2788.0548ms
+[10:58:28 INF] Request finished HTTP/2 POST https://localhost:7116/api/Auth/Login - 200 null application/json; charset=utf-8 1110.0089ms
+[10:58:33 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:58:33 INF] CORS policy execution successful.
+[10:58:33 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 14.0292ms
+[10:58:33 INF] Request starting HTTP/2 GET https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:58:33 INF] CORS policy execution successful.
+[10:58:33 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal)'
+[10:58:33 INF] Route matched with {action = "GetOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[10:58:33 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[10:58:33 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[10:58:33 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[10:58:33 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal) in 262.0117ms
+[10:58:33 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal)'
+[10:58:33 INF] Request finished HTTP/2 GET https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 372.4456ms
+[10:58:35 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders/GetUnpaidOrder?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:58:35 INF] CORS policy execution successful.
+[10:58:35 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders/GetUnpaidOrder?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 14.0205ms
+[10:58:35 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders/GetUnpaidOrder?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:58:35 INF] CORS policy execution successful.
+[10:58:35 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[10:58:35 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] GetUnpaidOrder(System.String) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[10:58:35 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 115.514ms
+[10:58:35 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[10:58:35 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No service for type 'PaymentGatewayPortal.Services.IUnpaidOrderService' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder(String id) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Controllers\UnpaidOrdersController.cs:line 46
+   at lambda_method286(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[10:58:35 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders/GetUnpaidOrder?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 500 null text/plain; charset=utf-8 197.1618ms
+[10:58:43 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders/GetUnpaidOrder?searchTerm=&fromDate=2025-07-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:58:43 INF] CORS policy execution successful.
+[10:58:43 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders/GetUnpaidOrder?searchTerm=&fromDate=2025-07-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 13.0527ms
+[10:58:43 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders/GetUnpaidOrder?searchTerm=&fromDate=2025-07-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:58:43 INF] CORS policy execution successful.
+[10:58:43 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[10:58:43 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[PaymentGatewayPortal.Datas.Entities.Order]]] GetUnpaidOrder(System.String) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[10:58:43 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 48.384ms
+[10:58:43 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[10:58:43 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No service for type 'PaymentGatewayPortal.Services.IUnpaidOrderService' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder(String id) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Controllers\UnpaidOrdersController.cs:line 46
+   at lambda_method286(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[10:58:43 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders/GetUnpaidOrder?searchTerm=&fromDate=2025-07-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 500 null text/plain; charset=utf-8 100.2879ms
+[10:59:21 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:59:21 INF] CORS policy execution successful.
+[10:59:21 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 14.6433ms
+[10:59:21 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:59:21 INF] CORS policy execution successful.
+[10:59:21 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[10:59:21 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[10:59:21 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 87.4445ms
+[10:59:21 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[10:59:21 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No service for type 'PaymentGatewayPortal.Services.IUnpaidOrderService' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder(BaseFilterRequest filter) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Controllers\UnpaidOrdersController.cs:line 25
+   at lambda_method294(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[10:59:21 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 500 null text/plain; charset=utf-8 139.2119ms
+[10:59:34 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:59:34 INF] CORS policy execution successful.
+[10:59:34 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 20.0493ms
+[10:59:34 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[10:59:34 INF] CORS policy execution successful.
+[10:59:34 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[10:59:34 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[10:59:34 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 124.6384ms
+[10:59:34 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[10:59:34 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No service for type 'PaymentGatewayPortal.Services.IUnpaidOrderService' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder(BaseFilterRequest filter) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Controllers\UnpaidOrdersController.cs:line 25
+   at lambda_method294(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[10:59:34 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 500 null text/plain; charset=utf-8 206.1341ms
+[11:00:39 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:00:39 INF] CORS policy execution successful.
+[11:00:39 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 89.6291ms
+[11:00:39 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:00:39 INF] CORS policy execution successful.
+[11:00:39 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:00:39 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:00:42 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 3209.9359ms
+[11:00:42 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:00:42 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No service for type 'PaymentGatewayPortal.Services.IUnpaidOrderService' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder(BaseFilterRequest filter) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Controllers\UnpaidOrdersController.cs:line 25
+   at lambda_method294(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[11:00:42 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 500 null text/plain; charset=utf-8 3269.8816ms
+[11:00:49 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:00:49 INF] CORS policy execution successful.
+[11:00:49 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 13.8229ms
+[11:00:49 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:00:49 INF] CORS policy execution successful.
+[11:00:49 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:00:49 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:00:55 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 6221.1717ms
+[11:00:55 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:00:55 ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: No service for type 'PaymentGatewayPortal.Services.IUnpaidOrderService' has been registered.
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService(IServiceProvider provider, Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder(BaseFilterRequest filter) in E:\SourceCode\PaymentGateway\PaymentGatewayPortal\Controllers\UnpaidOrdersController.cs:line 25
+   at lambda_method294(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+[11:00:55 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 500 null text/plain; charset=utf-8 6396.743ms
+[11:01:32 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[11:01:32 INF] Now listening on: https://localhost:7116
+[11:01:32 INF] Now listening on: http://localhost:5146
+[11:01:32 INF] Application started. Press Ctrl+C to shut down.
+[11:01:32 INF] Hosting environment: Development
+[11:01:32 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[11:01:33 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[11:01:33 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 254.4427ms
+[11:01:33 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[11:01:33 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[11:01:33 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 22.0216ms
+[11:01:33 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 54.5074ms
+[11:01:33 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[11:01:34 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 209.1515ms
+[11:01:38 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:01:38 INF] CORS policy execution successful.
+[11:01:38 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 152.2824ms
+[11:01:38 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:01:38 INF] CORS policy execution successful.
+[11:01:38 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:01:38 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:01:48 INF] Executed DbCommand (67ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:01:48 INF] Executed DbCommand (11ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:01:48 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:01:48 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 10005.9714ms
+[11:01:48 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:01:48 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 10230.8156ms
+[11:01:50 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:01:50 INF] CORS policy execution successful.
+[11:01:50 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 16.0149ms
+[11:01:50 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:01:50 INF] CORS policy execution successful.
+[11:01:50 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:01:50 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:01:50 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:01:50 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:01:50 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:01:50 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 198.4487ms
+[11:01:50 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:01:50 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 245.2094ms
+[11:02:00 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:00 INF] CORS policy execution successful.
+[11:02:00 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 13.7822ms
+[11:02:00 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:00 INF] CORS policy execution successful.
+[11:02:00 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:00 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:02:00 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:02:00 INF] Executed DbCommand (6ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:02:00 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:02:00 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 151.5185ms
+[11:02:00 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:00 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 196.5912ms
+[11:02:07 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0002-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:07 INF] CORS policy execution successful.
+[11:02:07 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0002-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 16.2858ms
+[11:02:07 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0002-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:07 INF] CORS policy execution successful.
+[11:02:07 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:07 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:02:07 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0020-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:07 INF] Executed DbCommand (6ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:02:07 INF] CORS policy execution successful.
+[11:02:07 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0020-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 33.0592ms
+[11:02:07 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0020-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:07 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:02:07 INF] CORS policy execution successful.
+[11:02:07 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:07 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0202-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:07 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:02:07 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:02:07 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 180.9751ms
+[11:02:07 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:07 INF] CORS policy execution successful.
+[11:02:07 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0002-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 242.37ms
+[11:02:07 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0202-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:07 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0202-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 46.8244ms
+[11:02:07 INF] CORS policy execution successful.
+[11:02:07 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:07 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:02:07 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:02:07 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:02:07 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:02:07 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 245.0718ms
+[11:02:07 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:02:07 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:07 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0020-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 356.3741ms
+[11:02:07 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:02:07 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:02:07 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 227.4771ms
+[11:02:07 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:07 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=0202-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 311.4774ms
+[11:02:09 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2024-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:09 INF] CORS policy execution successful.
+[11:02:09 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2024-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 14.0152ms
+[11:02:09 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2024-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:02:09 INF] CORS policy execution successful.
+[11:02:09 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:09 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:02:09 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:02:09 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:02:09 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:02:09 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 125.4675ms
+[11:02:09 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:02:09 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2024-01-01&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 167.3169ms
+[11:03:10 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:03:10 INF] CORS policy execution successful.
+[11:03:10 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 21.7789ms
+[11:03:10 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:03:10 INF] CORS policy execution successful.
+[11:03:10 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:03:10 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:03:10 INF] Executed DbCommand (20ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:03:10 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:03:10 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:03:10 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 195.3516ms
+[11:03:10 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:03:10 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 246.2606ms
+[11:03:11 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:03:11 INF] CORS policy execution successful.
+[11:03:11 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 14.4183ms
+[11:03:11 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:03:11 INF] CORS policy execution successful.
+[11:03:11 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:03:11 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:03:11 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:03:11 INF] Executed DbCommand (4ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:03:11 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:03:11 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 227.9769ms
+[11:03:11 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:03:11 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 272.0552ms
+[11:03:49 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:03:49 INF] CORS policy execution successful.
+[11:03:49 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 12.4345ms
+[11:03:49 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:03:49 INF] CORS policy execution successful.
+[11:03:49 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:03:49 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:03:49 INF] Executed DbCommand (6ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:03:49 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:03:49 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:03:49 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 138.8622ms
+[11:03:49 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:03:49 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 181.7271ms
+[11:04:01 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:01 INF] CORS policy execution successful.
+[11:04:01 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 13.8568ms
+[11:04:01 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:01 INF] CORS policy execution successful.
+[11:04:01 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:01 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:01 INF] Executed DbCommand (4ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:01 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:01 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:01 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 145.695ms
+[11:04:01 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:01 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 187.6107ms
+[11:04:06 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:06 INF] CORS policy execution successful.
+[11:04:06 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 14.8449ms
+[11:04:06 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:06 INF] CORS policy execution successful.
+[11:04:06 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:06 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:06 INF] Executed DbCommand (4ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:06 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:06 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:06 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 132.0858ms
+[11:04:06 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:06 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 176.2236ms
+[11:04:11 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:11 INF] CORS policy execution successful.
+[11:04:11 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:11 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:11 INF] Executed DbCommand (4ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:11 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:11 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:11 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 138.2211ms
+[11:04:11 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:11 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 178.8072ms
+[11:04:13 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:13 INF] CORS policy execution successful.
+[11:04:13 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 18.5528ms
+[11:04:13 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:13 INF] CORS policy execution successful.
+[11:04:13 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:13 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:13 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:14 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:14 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:14 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 179.1212ms
+[11:04:14 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:14 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 223.3276ms
+[11:04:17 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:17 INF] CORS policy execution successful.
+[11:04:17 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:17 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:17 INF] Executed DbCommand (6ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:17 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:17 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:17 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 140.896ms
+[11:04:17 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:17 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 186.0432ms
+[11:04:27 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:27 INF] CORS policy execution successful.
+[11:04:27 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 13.5618ms
+[11:04:27 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:27 INF] CORS policy execution successful.
+[11:04:27 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:27 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:27 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:27 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:27 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:27 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 135.3468ms
+[11:04:27 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:27 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 181.5566ms
+[11:04:30 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:30 INF] CORS policy execution successful.
+[11:04:30 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:30 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:30 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:30 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:31 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:31 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 142.9955ms
+[11:04:31 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:31 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 186.5231ms
+[11:04:35 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:35 INF] CORS policy execution successful.
+[11:04:35 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 13.7546ms
+[11:04:35 INF] Request starting HTTP/2 GET https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:35 INF] CORS policy execution successful.
+[11:04:35 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal)'
+[11:04:35 INF] Route matched with {action = "GetOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[11:04:35 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:35 INF] Executed DbCommand (6ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:35 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:35 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal) in 159.1318ms
+[11:04:35 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal)'
+[11:04:35 INF] Request finished HTTP/2 GET https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 209.4938ms
+[11:04:36 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:36 INF] CORS policy execution successful.
+[11:04:36 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 15.0939ms
+[11:04:36 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:36 INF] CORS policy execution successful.
+[11:04:36 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:36 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:36 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:36 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:36 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:36 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 132.2137ms
+[11:04:36 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:36 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 175.2643ms
+[11:04:37 INF] Request starting HTTP/2 GET https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:37 INF] CORS policy execution successful.
+[11:04:37 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal)'
+[11:04:37 INF] Route matched with {action = "GetOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[11:04:37 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:37 INF] Executed DbCommand (4ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:37 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:37 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal) in 128.1767ms
+[11:04:37 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal)'
+[11:04:37 INF] Request finished HTTP/2 GET https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 175.2462ms
+[11:04:38 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:38 INF] CORS policy execution successful.
+[11:04:38 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:38 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:38 INF] Executed DbCommand (7ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:38 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:38 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:38 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 131.9876ms
+[11:04:38 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:38 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 178.9313ms
+[11:04:39 INF] Request starting HTTP/2 GET https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:39 INF] CORS policy execution successful.
+[11:04:39 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal)'
+[11:04:39 INF] Route matched with {action = "GetOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.OrdersController (PaymentGatewayPortal).
+[11:04:39 INF] Executed DbCommand (6ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:39 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:39 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:39 INF] Executed action PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal) in 134.126ms
+[11:04:39 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrdersController.GetOrder (PaymentGatewayPortal)'
+[11:04:39 INF] Request finished HTTP/2 GET https://localhost:7116/api/Orders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 177.7741ms
+[11:04:40 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:40 INF] CORS policy execution successful.
+[11:04:40 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:40 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:41 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:41 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:41 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:41 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 132.3034ms
+[11:04:41 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:41 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 179.6086ms
+[11:04:49 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:49 INF] CORS policy execution successful.
+[11:04:49 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 15.441ms
+[11:04:49 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:49 INF] CORS policy execution successful.
+[11:04:49 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:49 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:49 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:49 INF] Executed DbCommand (5ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:49 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:49 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 147.2785ms
+[11:04:49 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:49 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-07-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 189.4722ms
+[11:04:52 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:52 INF] CORS policy execution successful.
+[11:04:52 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 204 null null 13.4925ms
+[11:04:52 INF] Request starting HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - null null
+[11:04:52 INF] CORS policy execution successful.
+[11:04:52 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:52 INF] Route matched with {action = "GetUnpaidOrder", controller = "UnpaidOrders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.IEnumerable`1[PaymentGatewayPortal.Datas.Entities.Order]]]] GetUnpaidOrder(PaymentGatewayPortal.Models.BaseFilterRequest) on controller PaymentGatewayPortal.Controllers.UnpaidOrdersController (PaymentGatewayPortal).
+[11:04:52 INF] Executed DbCommand (6ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*)
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+[11:04:52 INF] Executed DbCommand (6ms) [Parameters=[@__filterRequest_FromDate_Value_0='?' (DbType = DateTime), @__filterRequest_ToDate_Value_1='?' (DbType = DateTime), @__filterRequest_OwnerId_2='?' (DbType = Guid), @__p_4='?' (DbType = Int32), @__p_3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`BillNumber`, `o`.`Code`, `o`.`CreatedDate`, `o`.`DetailPayment`, `o`.`DiscountAmount`, `o`.`FtCode`, `o`.`MerchantId`, `o`.`Note`, `o`.`OwnerId`, `o`.`QrCode`, `o`.`ReferenceLabelCode`, `o`.`RemainingAmount`, `o`.`Status`, `o`.`TerminalId`, `o`.`TransactionAmount`, `o`.`TransactionPurpose`, `o`.`UpdatedDate`
+FROM `Order` AS `o`
+WHERE ((((`o`.`Status` = 0) AND (`o`.`TransactionAmount` <= 10000.0)) AND (`o`.`CreatedDate` >= @__filterRequest_FromDate_Value_0)) AND (`o`.`CreatedDate` <= @__filterRequest_ToDate_Value_1)) AND (`o`.`OwnerId` = @__filterRequest_OwnerId_2)
+ORDER BY `o`.`CreatedDate` DESC
+LIMIT @__p_4 OFFSET @__p_3
+[11:04:52 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.IEnumerable`1[[PaymentGatewayPortal.Datas.Entities.Order, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:52 INF] Executed action PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal) in 140.0717ms
+[11:04:52 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.UnpaidOrdersController.GetUnpaidOrder (PaymentGatewayPortal)'
+[11:04:52 INF] Request finished HTTP/2 GET https://localhost:7116/api/UnpaidOrders?searchTerm=&fromDate=2025-01-07&toDate=2025-08-07&status=0&page=1&pageSize=5&ownerId= - 200 null application/json; charset=utf-8 189.9438ms
+[11:04:54 INF] Request starting HTTP/2 OPTIONS https://localhost:7116/api/OrderDetails/GetListByOrderId/1297737d-e0e5-458c-af1f-c6529d6c9ec8 - null null
+[11:04:54 INF] CORS policy execution successful.
+[11:04:54 INF] Request finished HTTP/2 OPTIONS https://localhost:7116/api/OrderDetails/GetListByOrderId/1297737d-e0e5-458c-af1f-c6529d6c9ec8 - 204 null null 15.1275ms
+[11:04:54 INF] Request starting HTTP/2 GET https://localhost:7116/api/OrderDetails/GetListByOrderId/1297737d-e0e5-458c-af1f-c6529d6c9ec8 - null null
+[11:04:54 INF] CORS policy execution successful.
+[11:04:54 INF] Executing endpoint 'PaymentGatewayPortal.Controllers.OrderDetailsController.GetByOrderDetailId (PaymentGatewayPortal)'
+[11:04:54 INF] Route matched with {action = "GetByOrderDetailId", controller = "OrderDetails"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[System.Collections.Generic.List`1[PaymentGatewayPortal.Datas.Entities.OrderDetail]]]] GetByOrderDetailId(System.String) on controller PaymentGatewayPortal.Controllers.OrderDetailsController (PaymentGatewayPortal).
+[11:04:54 INF] Executed DbCommand (5ms) [Parameters=[@__orderId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CreatedDate`, `o`.`DiscountAmount`, `o`.`OrderId`, `o`.`OwnerId`, `o`.`Price`, `o`.`ProductCode`, `o`.`ProductName`, `o`.`Quantity`, `o`.`Total`, `o`.`TotalAfterDiscount`, `o`.`Unit`, `o`.`UpdatedDate`
+FROM `OrderDetail` AS `o`
+WHERE `o`.`OrderId` = @__orderId_0
+[11:04:54 INF] Executing ObjectResult, writing value of type 'PaymentGatewayPortal.Models.Responses.BaseApiResponse`1[[System.Collections.Generic.List`1[[PaymentGatewayPortal.Datas.Entities.OrderDetail, PaymentGatewayPortal, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+[11:04:54 INF] Executed action PaymentGatewayPortal.Controllers.OrderDetailsController.GetByOrderDetailId (PaymentGatewayPortal) in 126.694ms
+[11:04:54 INF] Executed endpoint 'PaymentGatewayPortal.Controllers.OrderDetailsController.GetByOrderDetailId (PaymentGatewayPortal)'
+[11:04:54 INF] Request finished HTTP/2 GET https://localhost:7116/api/OrderDetails/GetListByOrderId/1297737d-e0e5-458c-af1f-c6529d6c9ec8 - 200 null application/json; charset=utf-8 173.1188ms

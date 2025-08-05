@@ -1,0 +1,28 @@
+[10:11:32 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[10:11:32 INF] Now listening on: https://localhost:7116
+[10:11:32 INF] Now listening on: http://localhost:5146
+[10:11:33 INF] Application started. Press Ctrl+C to shut down.
+[10:11:33 INF] Hosting environment: Development
+[10:11:33 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[10:11:33 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[10:11:33 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 283.9663ms
+[10:11:33 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[10:11:33 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[10:11:33 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 11.1368ms
+[10:11:33 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 92.3709ms
+[10:11:33 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[10:11:34 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 193.8697ms
+[10:22:25 INF] User profile is available. Using 'C:\Users\Administrator\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+[10:22:25 INF] Now listening on: https://localhost:7116
+[10:22:25 INF] Now listening on: http://localhost:5146
+[10:22:25 INF] Application started. Press Ctrl+C to shut down.
+[10:22:25 INF] Hosting environment: Development
+[10:22:25 INF] Content root path: E:\SourceCode\PaymentGateway\PaymentGatewayPortal
+[10:22:26 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/index.html - null null
+[10:22:26 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/index.html - 200 null text/html;charset=utf-8 246.5969ms
+[10:22:26 INF] Request starting HTTP/2 GET https://localhost:7116/_vs/browserLink - null null
+[10:22:26 INF] Request starting HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - null null
+[10:22:26 INF] Request finished HTTP/2 GET https://localhost:7116/_framework/aspnetcore-browser-refresh.js - 200 13776 application/javascript; charset=utf-8 15.9171ms
+[10:22:26 INF] Request finished HTTP/2 GET https://localhost:7116/_vs/browserLink - 200 null text/javascript; charset=UTF-8 50.1678ms
+[10:22:26 INF] Request starting HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - null null
+[10:22:27 INF] Request finished HTTP/2 GET https://localhost:7116/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 211.2591ms

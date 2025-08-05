@@ -1,0 +1,11 @@
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\PaymentGateway.exe
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\appsettings.Development.json
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\appsettings.json
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\PaymentGateway.dll
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\PaymentGateway.deps.json
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\PaymentGateway.runtimeconfig.json
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\PaymentGateway.pdb
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\Microsoft.OpenApi.dll
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\Swashbuckle.AspNetCore.Swagger.dll
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\SourceCode\PaymentGateway\obj\Release\net8.0\win-x64\PubTmp\Out\Swashbuckle.AspNetCore.SwaggerUI.dll

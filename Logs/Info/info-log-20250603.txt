@@ -1,0 +1,59 @@
+[11:33:41 INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[11:33:41 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[11:33:41 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+[11:33:41 INF] Applying migration '20250603043308_AddSetting'.
+[11:33:41 INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Setting` (
+    `Id` char(36) COLLATE ascii_general_ci NOT NULL,
+    `Group` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Key` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Value` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NULL,
+    `IsActive` tinyint(1) NOT NULL,
+    `CreatedDate` datetime(6) NULL,
+    `UpdatedDate` datetime(6) NULL,
+    `OwnerId` char(36) COLLATE ascii_general_ci NULL,
+    CONSTRAINT `PK_Setting` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+[11:33:41 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20250603043308_AddSetting', '8.0.11');
+[13:31:43 INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[13:31:43 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[13:31:43 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+[13:31:43 INF] Applying migration '20250603063127_UpdateNullValueInSetting'.
+[13:31:43 INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `Setting` MODIFY COLUMN `Value` longtext CHARACTER SET utf8mb4 NULL;
+[13:31:43 INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `Setting` MODIFY COLUMN `Key` longtext CHARACTER SET utf8mb4 NULL;
+[13:31:43 INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `Setting` MODIFY COLUMN `IsActive` tinyint(1) NULL;
+[13:31:43 INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `Setting` MODIFY COLUMN `Group` longtext CHARACTER SET utf8mb4 NULL;
+[13:31:43 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20250603063127_UpdateNullValueInSetting', '8.0.11');
+[14:43:45 INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[14:43:45 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='payment_gateway1' AND TABLE_NAME='__EFMigrationsHistory';
+[14:43:45 INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+[14:43:45 INF] Applying migration '20250603073945_UpdateGroupSettingFieldType'.
+[14:43:46 INF] Executed DbCommand (29ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `Setting` MODIFY COLUMN `Group` int NULL;
+[14:43:46 INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20250603073945_UpdateGroupSettingFieldType', '8.0.11');
